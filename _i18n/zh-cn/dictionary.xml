@@ -3499,7 +3499,6 @@
   <block id="c773b38bfd21b7a35d0d8783b04fa05f" category="inline-link">使用 volume move start 命令在现有卷上启用加密</block>
   <block id="666b05db74464377ceeeff39f469bcde" category="paragraph"><block ref="e31e4085164f9a5d9e1c0ec1ca25fc65" prefix="" category="inline-code"></block></block>
   <block id="214d6a2680fcbe83e2c825740dae5888" category="admonition">如果您的存储配置包含已启用加密的卷、请按照中的步骤进行操作<block ref="f72c159bffbf92db3704805be06f351f" category="inline-link-rx"></block> 以移动这些卷。</block>
-  <block id="d59048f21fd887ad520398ce677be586" category="inline-link-macro">了解更多信息。</block>
   <block id="7fbeff1dd4b772a22c3163f4be820b9c" category="cell">配置为ASA的AFF A220</block>
   <block id="ac8778c8e9d09a5fbedc8eed17a252ae" category="cell">配置为ASA的AFF A700</block>
   <block id="0814a528a6e09bdfa454da4598d03b6a" category="cell">ASA A150</block>
@@ -3938,8 +3937,6 @@
   <block id="17ff48b429522b181dd38c99ad361c90" category="section-title">连接到交换机连接的集群</block>
   <block id="ac431d04c49bd36c09bfbc24a8f894f9" category="inline-link-macro">NetApp错误在线中的错误ID COBTP-166978</block>
   <block id="f24d3bbf01666420670f76d88d0728aa" category="paragraph">如果无法将现有节点上的e0a或e0b集群端口链接到新节点上的集群端口，请参见 <block ref="7be812dd65bbd3f39bbb06fd50caac76" category="inline-link-macro-rx"></block>。</block>
-  <block id="33bb7bcaf48f0fdda36a26455a40a230" category="inline-link-macro">详细了解存储效率</block>
-  <block id="6d6b534c9b53f9b5663ea4448a9c5c5a" category="paragraph"><block ref="7e7ac2ea54718abbfde88230c884c797" category="inline-link-macro-rx"></block>(英文)</block>
   <block id="2b05a3de35946226b44f265788b807c9" category="cell">从ONTAP开始支持...</block>
   <block id="8643f1ec20c68bd9122a5e9c431fe6fe" category="cell">FAS70、FAS90</block>
   <block id="1a6c927dff2b4164c21b2d570f87ed5c" category="cell">9.15.1P3</block>
@@ -3950,7 +3947,6 @@
   <block id="6a171bc0a83fdc8cf2cad914f26e60f7" category="inline-image-macro">将node1和node2替换为node3和node4</block>
   <block id="3aaf8e09b00062e6ef2a6306db035456" category="paragraph"><block ref="3aaf8e09b00062e6ef2a6306db035456" category="inline-image-macro-rx" type="image"></block></block>
   <block id="ab209cb8d12b2f480578b4949df8aaa0" category="paragraph"><block ref="ab209cb8d12b2f480578b4949df8aaa0" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="75b20a9dfdabc84f9f91512eb8cfbda8" category="list-text">对于FAS70和FAS90系统、ONTAP仅转换在升级之前已启用存储效率的现有精简配置卷的存储效率。</block>
   <block id="062789e6044bfae1e66a58c85ebf5281" category="paragraph"><block ref="062789e6044bfae1e66a58c85ebf5281" category="inline-image-macro-rx" type="image"></block></block>
   <block id="f52cbea23351114ee0b3b28c1c53db00" category="paragraph"><block ref="f52cbea23351114ee0b3b28c1c53db00" category="inline-image-macro-rx" type="image"></block></block>
   <block id="52c65abc1d4cdef95969c778420220da" category="paragraph">您可以使用ARL将非根聚合从原始节点迁移到同一集群中的新节点、从而无中断升级一对运行ONTAP的节点上的控制器硬件。升级期间，可以访问要升级的节点上托管的数据。</block>
@@ -4013,8 +4009,6 @@
   <block id="e0d8a184e851ebead0da8ef2d160d077" category="cell">AFF C800</block>
   <block id="1f402faca892747a0f6cddf437d1f59d" category="admonition">不支持通过ASA升级到ASA R2替代系统。有关将数据从ASA迁移到ASA R2系统的信息，请参见<block ref="1aa51bb167bf6182c65d56fb25d15ddf" category="inline-link-macro-rx"></block>。</block>
   <block id="730be9363075afaad4bc7b65f4d050bf" category="admonition">不支持通过ASA升级到ASA R2替代系统。有关将数据从ASA迁移到ASA R2的信息，请参见<block ref="1aa51bb167bf6182c65d56fb25d15ddf" category="inline-link-macro-rx"></block>。</block>
-  <block id="9903e8198da89233d9c0b5d62c39d3f4" category="list-text">升级到9.15.1 9.151或更高版本中推出的系统时、ONTAP会转换现有卷的存储效率、并应用新的存储效率功能来利用硬件卸载功能。这是一个自动后台进程、不会对系统性能造成明显影响。</block>
-  <block id="8563635251febb88efccfa4dc597ac2c" category="list-text">对于AFF A20、AFF A30、AFF A50、AFF A70、AFF A90、AFF A1K、AFF C30、AFF C60和AFF C80、ONTAP转换所有现有精简配置卷的存储效率、包括未使用存储效率的卷。</block>
   <block id="18d67a42853f70b2875eaf5e8cb56d86" category="inline-link-macro">使用system controller Replace命令升级9.15.1 9.151及更高版本中引入的控制器硬件</block>
   <block id="cc6089132b9a5e4af29a76834480cc1a" category="cell">AFF A50</block>
   <block id="0bd0e673df4c14cae45a11fac30c530b" category="cell">9.16.1</block>
@@ -4049,7 +4043,6 @@
   <block id="272a450c6ea3defcd086653ca258b1fa" category="cell">AFF C250 ^1^</block>
   <block id="97e088aeca6a3e2a2bc17350f34b7218" category="cell">AFF A250 ^1^</block>
   <block id="b2814657dfac1dabde77f882a020a961" category="cell">AFF C800 ^1^</block>
-  <block id="7a18c9d9684dbe0ff71dd38b402919ff" category="paragraph">^1^升级到9.15.1 9.151或更高版本中推出的系统时、ONTAP会转换所有现有精简配置卷(包括未使用存储效率的卷)的存储效率、并应用利用硬件卸载功能的新存储效率功能。这是一个自动后台进程、不会对系统性能造成明显影响。<block ref="7746afbac27a580f36b90211e9daf7d0" category="inline-link-rx"></block>(英文)</block>
   <block id="8779820ede180142ea9a886915bf8d48" category="paragraph">如果可能、NetApp强烈建议您在旧系统和替代系统上使用相同的ONTAP版本。</block>
   <block id="adc0572a61ebaa9af4ad0a72888c0550" category="paragraph">在操作步骤期间，您可以使用替代控制器硬件升级原始控制器硬件，从而重新定位非根聚合的所有权。您可以在旧控制器节点之间迁移非根聚合。安装替代节点后、您可以将非根聚合从旧控制器节点迁移到替代控制器节点。在升级操作步骤期间，您可以访问要升级的节点上托管的数据。在继续操作时，您还可以在集群中的节点之间迁移数据 LIF 。</block>
   <block id="609e41181c8aa12d98f7504b88c82f1b" category="paragraph">更换的控制器硬件取决于现有系统型号类型：</block>
@@ -4097,7 +4090,6 @@
   <block id="2102d82fe428d3bed4a9ceb68e9e0f82" category="paragraph">^1^要升级到AFF A20、必须先将AFF A150或AFF A220转换为DS224C磁盘架、方法是将控制器模块更换为IOM12模块。请参阅。 <block ref="171f0c02e855777efc31bfbf778d3eb2" category="inline-link-macro-rx"></block></block>
   <block id="db5b0d637083aecc613ebcf8c6de30c8" category="paragraph">^2^ AFF A20、AFF A50、AFF A70和AFF A90是集成系统、在HA配置中具有两个控制器、在一个机箱中具有板载磁盘：</block>
   <block id="378260d1609d9b96d53d9fcd976221f0" category="list-text">您正在执行以下升级之一：</block>
-  <block id="967121583f4d2a0229d569d3b7b97f41" category="list-text">对于AFF A20、AFF A30、AFF A50、AFF A70、AFF A90、AFF A1K、AFF C30、AFF C60和AFF C80系统、ONTAP可转换所有现有精简配置卷的存储效率、包括未使用存储效率的卷。</block>
   <block id="fcc98da30f9fe94aaa635e6381b72554" category="list-text">AFF A20、AFF A50、AFF A70、AFF A90、AFF A1K、FAS70和FAS90系统为集群和HA连接共享100GbE网络端口。这些系统可以支持与传统集群交换机建立10GbE或25GbE集群连接；但是、当不再需要10GbE和25GbE交换机时、NetApp建议更新到100GbE集群速度。有关详细信息，请参见以下知识库文章：</block>
   <block id="d403eb5d1a3dd37e397850942a0e2aa1" category="paragraph">对于集群和HA连接、AFF 2020系统会共享10GbE和25GbE网络端口。这些是AFF A20系统支持的唯一网络端口集群连接。</block>
   <block id="1e08e52a85eb1ffb2284468e3498db1d" category="sidebar">更换AFF A250或AFF C250</block>
@@ -5602,4 +5594,11 @@
   <block id="e25c139136794abce425d3fa0a956e7c" category="list-text">将 node2 集群 LIF 迁移到 node2 集群端口：</block>
   <block id="0038bfbc8a298594554dbee7e17ca566" category="paragraph"><block ref="2206b486a3e9547383ad932f7fc33509" prefix="" category="inline-code"></block></block>
   <block id="d4ca4de004c509fdca6f6baba9d067b3" category="cell">9.11.1 或更高版本</block>
+  <block id="7fb1ba83d620810ba785533f8ed257ed" category="inline-link-macro">增加卷活动文件系统的大小</block>
+  <block id="dc409ddc5e4f57b2644cd47372db8131" category="list-text">如果您运行的是 ONTAP 9.19.1 或更早版本，并且要将卷从使用 8k 自适应压缩的系统移动到支持 QuickAssist Technology 和 32k 压缩的系统，则应在移动卷之前<block ref="96cbc197af761b2cc9ca734707c09858" category="inline-link-macro-rx"></block>。</block>
+  <block id="bf7c7f7216ea3bf75b02bfda9e209e05" category="inline-link-macro">支持 QuickAssist 技术和 32k 压缩的 AFF 和 FAS 平台</block>
+  <block id="59067254bf7855a2d4c1f8c71bf9a19a" category="paragraph">了解 <block ref="f446cfe4c97b4e0d530301180785c538" category="inline-link-macro-rx"></block></block>
+  <block id="6d63312a8ff864202d7db9632f0c3194" category="inline-link-macro">详细了解支持 QAT 和专用卸载处理器存储效率的系统</block>
+  <block id="84bc98f81c562505a3343c90d0f0dcc2" category="list-text">当您从不支持 QuickAssist 技术（QAT）的系统升级到支持该技术的系统时，ONTAP 会使用专用卸载处理器将现有卷的存储效率从 8k 自适应压缩转换为 32k 数据压缩。专用卸载处理器存储效率需要使用 QAT，并且在受支持的系统上默认启用该技术。<block ref="9b7428bc8fa4ce8b620bca09c918bec9" category="inline-link-macro-rx"></block>。</block>
+  <block id="4686d3dbd1aa1112fd72f18713f6174d" category="paragraph">^1^ 当您从不支持 QuickAssist 技术（QAT）的系统升级到支持该技术的系统时，ONTAP 会使用专用的卸载处理器将现有卷的存储效率从 8k 自适应压缩转换为 32k 数据压缩。专用卸载处理器存储效率需要使用 QAT，并且在受支持的系统上默认启用该技术。<block ref="9b7428bc8fa4ce8b620bca09c918bec9" category="inline-link-macro-rx"></block>。</block>
 </blocks>
